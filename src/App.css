@@ -1,0 +1,43 @@
+@import "tailwindcss";
+h1,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+a {
+  text-decoration: none;
+  color: black;
+}
+button {
+  cursor: pointer;
+}
+
+@theme{
+    --color-black100:#121212;
+    --color-grey10:#F0F0F0;
+    --color-green100:#1C6F39;
+    --color-perpul100:#983EC2;
+    --color-grey100:#D4D4D4;
+    --color-yellow:#EBBC01;
+    --breakpoint-mobile-sm: 576px;
+    --breakpoint-mobile-md: 640px;
+    --breakpoint-mobile-lg: 768px;
+    --breakpoint-laptop: 1024px;
+    --breakpoint-laptop-lg: 1148px;
+    --breakpoint-laptop-2xl: 1280px;
+    --font-Poppins-Bold: "Poppins-Bold";
+    --font-Regular: "Poppins-Regular";
+}
+@font-face {
+  font-family: Poppins-Regular;
+  src: url("../src/assets/font/Poppins-Regular.ttf");
+}
